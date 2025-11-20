@@ -1,0 +1,11 @@
+SELECT * FROM users WHERE id = 1
+SELECT id, name, email FROM customers WHERE active = 1 ORDER BY name
+SELECT u.name, p.product_name FROM users u JOIN purchases p ON u.id = p.user_id
+UPDATE users SET last_login = NOW() WHERE id = 5
+INSERT INTO logs (action, timestamp, user_id) VALUES ('login', '2025-08-15', 101)
+DELETE FROM sessions WHERE expired_at < NOW()
+SELECT COUNT(*) FROM orders WHERE status = 'completed'
+SELECT category, AVG(price) FROM products GROUP BY category
+SELECT * FROM articles WHERE title LIKE '%python%'
+SELECT id FROM users WHERE email = 'test@example.com'
+UPDATE products SET stock = stock - 1 WHERE id = 10 AND stock > 0
